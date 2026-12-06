@@ -13,7 +13,7 @@ Hotel booking website and hotel operations dashboard for Angkor Hotel in Siem Re
 - Admin-managed employee accounts with individual sign-in credentials and server-enforced role permissions.
 - Customer registration, account management, private reservation history, cleaning requests and guest feedback.
 - Guest feedback and promotion codes.
-- Express REST API and Prisma with a local SQLite database.
+- Express REST API and Prisma with PostgreSQL.
 
 Cash at reception is the only implemented payment method. Online payments, email notifications, image uploads and production deployment need additional provider/configuration work; the app does not simulate those features.
 
@@ -35,6 +35,7 @@ The starter inventory has 15 Standard rooms at **$15/night** and 15 Deluxe/Famil
 ## Requirements
 
 - Node.js and npm
+- PostgreSQL 17 or newer
 - Visual Studio Code
 
 This Windows computer may block the PowerShell `npm` script. Use `npm.cmd` in the VS Code terminal.
@@ -55,7 +56,7 @@ This Windows computer may block the PowerShell `npm` script. Use `npm.cmd` in th
    Copy-Item backend\.env.example backend\.env
    ```
 
-   The example config uses a local SQLite file, so no database account or server is needed. Set `JWT_SECRET` to at least 32 random characters (for example, run `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` and copy the result), and choose a unique `ADMIN_PASSWORD` of at least 12 characters. Keep this file private and do not commit it.
+   Start a local PostgreSQL server, create the `angkor_hotel` database and an application user, then set `DATABASE_URL` to that user's connection string. The example URL contains placeholders and is not a real password. Set `JWT_SECRET` to at least 32 random characters (for example, run `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"` and copy the result), and choose a unique `ADMIN_PASSWORD` of at least 12 characters. Keep this file private and do not commit it.
 
 3. Create the database tables and starter hotel rooms/admin account:
 
@@ -84,4 +85,4 @@ npm.cmd run build
 npm.cmd test
 ```
 
-The local database is stored at `backend\prisma\dev.db`. Use `npm.cmd --prefix backend run db:studio` to inspect records.
+The active database is selected by `DATABASE_URL`. The previous SQLite database remains at `backend\prisma\dev.db`, and its migration history is preserved under `backend\prisma\migrations-sqlite\`. No SQLite records have been imported into PostgreSQL yet; keep the SQLite file until the data migration is verified. Use `npm.cmd --prefix backend run db:studio` to inspect the configured database.
