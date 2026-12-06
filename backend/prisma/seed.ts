@@ -41,7 +41,7 @@ async function seed() {
           pricePerNight: roomType.price,
           capacity: roomType.capacity,
           amenities: JSON.stringify(['Wi-Fi', 'Air conditioning', 'Private bathroom']),
-          description: `Comfortable ${roomType.type.toLowerCase()} accommodation in Siem Reap.`,
+          description: `Comfortable ${roomType.type.toLowerCase()} accommodation in Phnom Penh.`,
         },
       })
     }

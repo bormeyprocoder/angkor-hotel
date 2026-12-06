@@ -193,13 +193,13 @@ function App() {
   return (
     <div className="hotel-site">
       <div className="topline">
-        <span>ANGKOR HOTEL <i /> SIEM REAP, CAMBODIA</span>
+        <span>ANGKOR HOTEL <i /> PHNOM PENH, CAMBODIA</span>
         <span>ENGLISH · USD</span>
       </div>
       <header className="site-header">
         <a className="brand" href="#home" aria-label="Angkor Hotel home">
           <span className="brand-mark">A</span>
-          <span><strong>ANGKOR</strong><small>HOTEL · SIEM REAP</small></span>
+          <span><strong>ANGKOR</strong><small>HOTEL · PHNOM PENH</small></span>
         </a>
         <button className="mobile-menu" onClick={() => setMobileMenu(!mobileMenu)} aria-label="Toggle menu">
           {mobileMenu ? <X size={21} /> : <Menu size={21} />}
@@ -222,12 +222,12 @@ function App() {
           <div className="hero-image" />
           <div className="hero-content">
             <p className="eyebrow eyebrow-light"><span /> A WARM WELCOME IN THE HEART OF CAMBODIA</p>
-            <h1>Find your calm<br />in <em>Siem Reap.</em></h1>
+            <h1>Find your calm<br />in <em>Phnom Penh.</em></h1>
             <p className="hero-copy">A thoughtful stay, a little Khmer hospitality, and a city waiting just outside your door.</p>
             <a className="hero-link" href="#story">Discover Angkor Hotel <ArrowRight size={16} /></a>
           </div>
-          <div className="hero-index">SIEM REAP · CAMBODIA</div>
-          <div className="hero-caption">A QUIET CORNER OF SIEM REAP</div>
+          <div className="hero-index">PHNOM PENH · CAMBODIA</div>
+          <div className="hero-caption">A QUIET CORNER OF PHNOM PENH</div>
         </section>
 
         <section className="booking-strip" id="stay">
@@ -296,7 +296,7 @@ function App() {
           <div className="story-copy">
             <p className="eyebrow">A PLACE WITH A POINT OF VIEW</p>
             <h2>Khmer warmth.<br /><em>City spirit.</em></h2>
-            <p>Angkor Hotel is a small, welcoming base for discovering Siem Reap. We believe good hospitality is in the details: a friendly hello, a comfortable room, and a team that knows the neighbourhood.</p>
+            <p>Angkor Hotel is a small, welcoming base for discovering Phnom Penh. We believe good hospitality is in the details: a friendly hello, a comfortable room, and a team that knows the neighbourhood.</p>
             <a className="text-link" href="#services">A little more about us <ArrowRight size={15} /></a>
             <div className="story-stamp"><span>សួស្តី</span><small>WELCOME, ALWAYS</small></div>
           </div>
@@ -338,9 +338,9 @@ function App() {
       </main>
       <footer className="site-footer" id="contact">
         <div className="footer-top">
-          <a className="brand brand-footer" href="#home"><span className="brand-mark">A</span><span><strong>ANGKOR</strong><small>HOTEL · SIEM REAP</small></span></a>
+          <a className="brand brand-footer" href="#home"><span className="brand-mark">A</span><span><strong>ANGKOR</strong><small>HOTEL · PHNOM PENH</small></span></a>
           <p>Stay a little closer to the heart of Cambodia.</p>
-          <div className="footer-contact"><span>SIEM REAP, CAMBODIA</span><a href="#stay">Plan a reservation</a></div>
+          <div className="footer-contact"><span>PHNOM PENH, CAMBODIA</span><a href="#stay">Plan a reservation</a></div>
         </div>
         <div className="footer-bottom"><span>© {new Date().getFullYear()} Angkor Hotel. All rights reserved.</span><span>MADE WITH CARE IN CAMBODIA</span></div>
       </footer>
