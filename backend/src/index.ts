@@ -16,6 +16,7 @@ import { reviewsRouter } from './routes/reviews.js'
 import { roomsRouter } from './routes/rooms.js'
 
 const app = express()
+app.set('trust proxy', 1)
 const port = Number(process.env.PORT ?? 4000)
 const frontendOrigin = process.env.FRONTEND_ORIGIN ?? 'http://localhost:5173'
 
